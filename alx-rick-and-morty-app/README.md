@@ -1,6 +1,23 @@
-# Rick and Morty GraphQL App
+# Rick and Morty GraphQL App with Error Boundary
 
-A Next.js application for exploring the Rick and Morty GraphQL API.
+A Next.js application for exploring the Rick and Morty GraphQL API with error boundary implementation.
+
+## Features
+
+- Next.js with TypeScript
+- Apollo Client for GraphQL
+- Tailwind CSS for styling
+- Episode browsing with pagination
+- Error Boundary for graceful error handling
+- Responsive design
+
+## Error Boundary Implementation
+
+The application includes an ErrorBoundary component that:
+- Catches JavaScript errors during rendering
+- Displays a fallback UI when errors occur
+- Provides error recovery with "Try again" functionality
+- Logs errors to the console for debugging
 
 ## Setup
 
@@ -16,15 +33,17 @@ A Next.js application for exploring the Rick and Morty GraphQL API.
 
 3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Features
+## Testing Error Boundary
 
-- Next.js with TypeScript
-- Apollo Client for GraphQL
-- Tailwind CSS for styling
-- ESLint for code quality
+Click the "Throw Error" button in the test component to see the Error Boundary in action.
 
 ## Project Structure
 
+- \`components/ErrorBoundary.tsx\` - Error boundary implementation
+- \`components/ErrorTest.tsx\` - Test component for error boundary
 - \`graphql/apolloClient.ts\` - Apollo Client configuration
 - \`graphql/queries.ts\` - GraphQL queries
-- \`pages/_app.tsx\` - Apollo Provider setup
+- \`interfaces/index.ts\` - TypeScript interfaces
+- \`components/common/EpisodeCard.tsx\` - Episode card component
+- \`pages/_app.tsx\` - App wrapper with error boundary
+- \`pages/index.tsx\` - Home page with episodes and error test
